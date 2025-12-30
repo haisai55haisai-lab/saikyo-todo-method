@@ -1,0 +1,20 @@
+{
+  "name": "saikyo-todo-method",
+  "version": "1.0.0",
+  "description": "最強Todoメソッド - 日次記入アプリ",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "keywords": [
+    "todo",
+    "productivity",
+    "日本語"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.6"
+  }
+}
